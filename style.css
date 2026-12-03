@@ -1,0 +1,502 @@
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:#10130f;color:#f2f1e9;font-family:"DM Sans",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.loader{position:fixed;inset:0;background:#01523f;color:#10130f;z-index:1000;display:flex;align-items:center;justify-content:center;gap:14px;font:900 34px "Barlow Condensed";letter-spacing:.04em}.loader i{width:38px;height:3px;background:#10130f;display:block;animation:load 1s infinite}@keyframes load{0%{transform:scaleX(.2);transform-origin:left}50%{transform:scaleX(1)}100%{transform:scaleX(.2);transform-origin:right}}.site-header{height:86px;position:absolute;top:0;left:0;width:100%;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 5.5%;border-bottom:1px solid #ffffff28}.brand{display:flex;align-items:center;gap:10px;min-width:0}.brand-mark{font:900 29px "Barlow Condensed";letter-spacing:-.08em;color:#01523f}.brand-mark span{color:#f3f1e9}.brand-name{font-size:9px;font-weight:700;line-height:1.15;letter-spacing:.1em}.desktop-nav{display:flex;gap:38px}.desktop-nav a,.nav-cta{font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:700}.desktop-nav a{opacity:.8;transition:.25s}.desktop-nav a:hover{color:#01523f}.nav-cta{background:#01523f;color:#10130f;padding:14px 20px}.nav-cta span{margin-left:20px}.menu-toggle{display:none;background:none;border:0}.hero{min-height:790px;height:100svh;max-height:1050px;position:relative;display:flex;align-items:center;padding:120px 8% 70px;overflow:hidden;background:#222}.hero-bg,.feature-photo,.community-bg{position:absolute;inset:0;background-size:cover;background-position:center}.hero-bg{background-image:url("https://gametimepadel.com/_next/image?q=75&url=%2Fimages%2Fblog-what-is-padel.png&w=3840");filter:saturate(.9);transform:scale(1.04)}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,#0b0f0ce8 0%,#0b0f0c99 48%,#0b0f0c35 100%),linear-gradient(0deg,#10130f 0%,transparent 32%)}.hero-topline{position:absolute;top:112px;left:8%;right:8%;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.15em;color:#ffffffad}.hero-content{position:relative;z-index:2;width:100%;max-width:1200px;margin:30px auto 0}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.16em;color:#01523f}.eyebrow b{color:#fff;margin-left:20px;font-weight:500}.hero-title{font:900 clamp(100px,18vw,260px)/.77 "Barlow Condensed";letter-spacing:-.055em;margin:35px 0 42px}.hero-title .line{display:block;overflow:hidden}.hero-title .line>span{display:block}.accent-line{color:#01523f}.hero-bottom{display:flex;align-items:end;gap:30px}.hero-bottom p{font-size:14px;line-height:1.55;color:#d3d5cd;margin:0}.round-link{width:52px;height:52px;border:1px solid #ffffff70;border-radius:50%;display:grid;place-items:center;font-size:22px;transition:.3s}.round-link:hover{background:#01523f;color:#10130f;border-color:#01523f;transform:translateY(4px)}.hero-side-note{margin-left:auto;font-size:9px;letter-spacing:.18em;writing-mode:vertical-rl;color:#ffffff8a}.hero-index{position:absolute;right:5.5%;bottom:50px;font-size:9px;letter-spacing:.15em;color:#ffffff88}.ticker{overflow:hidden;background:#01523f;color:#10130f;padding:19px 0}.ticker-track{display:flex;align-items:center;justify-content:space-around;gap:32px;white-space:nowrap;min-width:max-content;animation:marquee 25s linear infinite;font:800 27px "Barlow Condensed";letter-spacing:.04em}.ticker-track b{font-size:19px}@keyframes marquee{to{transform:translateX(-50%)}}.section-pad{padding:125px 8%}.section-label{display:flex;justify-content:space-between;border-top:1px solid #ffffff36;padding-top:15px;font-size:9px;letter-spacing:.15em;color:#a9afa3}.intro{position:relative;overflow:hidden}.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:8%;align-items:end;padding:95px 0 35px}.display{font:800 clamp(65px,10vw,145px)/.82 "Barlow Condensed";letter-spacing:-.035em;margin:0}.display em,.feature-word em,.join-title em{font-style:normal;color:#01523f}.intro-copy{max-width:430px;padding-bottom:8px}.lead{font-size:22px;line-height:1.35;font-weight:600;margin:0 0 24px}.intro-copy>p:not(.lead),.tournament-copy>p:not(.eyebrow),.experience-head>p,.gallery-heading>p{font-size:13px;line-height:1.8;color:#aeb4a9}.text-link{display:inline-block;margin-top:22px;font-size:10px;font-weight:700;letter-spacing:.12em;border-bottom:1px solid #01523f;padding-bottom:10px}.text-link span{color:#01523f;margin-left:28px}.intro-stamp{position:absolute;right:7%;top:190px;border:1px solid #01523f55;color:#01523f;border-radius:50%;width:75px;height:75px;display:grid;place-content:center;text-align:center;font:700 12px/.9 "Barlow Condensed";transform:rotate(12deg)}.feature-image{height:690px;position:relative;overflow:hidden}.feature-photo{background-image:url("https://static.piquet.pt/PF37981/l/jogo-padel_1683199537196_1767374991688.png");background-position:center 42%;filter:saturate(.65)}.feature-overlay{position:absolute;inset:0;background:linear-gradient(90deg,#0a0e0bc9,transparent 80%),linear-gradient(0deg,#10130f88,transparent 40%)}.feature-caption{position:absolute;top:35px;left:8%;right:8%;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.14em;color:#ffffffc4}.feature-word{position:absolute;left:8%;bottom:45px;font:900 clamp(95px,15vw,210px)/.72 "Barlow Condensed";letter-spacing:-.04em;margin:0}.experience{background:#e9e9df;color:#11150f}.experience .section-label{border-color:#1115;color:#666d60}.experience-head{display:flex;justify-content:space-between;align-items:end;padding:75px 0 65px}.experience-head .display{font-size:clamp(60px,9vw,125px)}.experience-head>p{max-width:250px;color:#53594e}.experience-head em{color:#01523f}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service-card{position:relative;min-width:0}.service-img{height:370px;background-size:cover;background-position:center;filter:saturate(.75);transition:transform .7s}.service-card:hover .service-img{transform:scale(.97)}.img-court{background-image:url("https://payment-ag.de/assets/hero-padel-BmkvcU5a.jpg")}.img-coach{background-image:url("https://r2-bucket.flowith.net/f/94d197387093688f/padel_court_led_stadium_index_5%401376x768.jpeg")}.img-community{background-image:url("https://images.squarespace-cdn.com/content/v1/609b9c22e5e6ae43afc408f2/4a41bd9e-0cce-4a19-87b2-f61b5ed2e9ea/INDOOR%2BPADEL%2BCOURT.png")}.service-number{position:absolute;z-index:2;top:15px;left:17px;color:white;font-size:10px;letter-spacing:.1em}.service-info{display:flex;justify-content:space-between;align-items:start;padding:20px 0;border-bottom:1px solid #1114}.service-info h3{font:800 34px "Barlow Condensed";margin:0 0 6px}.service-info p{font-size:11px;color:#5d6358;max-width:230px;line-height:1.6;margin:0}.service-info>span{font-size:22px}.manifesto{padding:115px 8% 55px;background:#01523f;color:#10130f;overflow:hidden}.manifesto-kicker,.manifesto-bottom{font-size:9px;font-weight:700;letter-spacing:.15em}.manifesto-text{font:900 clamp(52px,9.3vw,136px)/.88 "Barlow Condensed";letter-spacing:-.04em;margin:70px 0 95px}.manifesto-text span{display:block}.manifesto-text .green-text{color:#f2f1e9;-webkit-text-stroke:1px #10130f}.manifesto-bottom{display:flex;justify-content:space-between;border-top:1px solid #10134a;padding-top:15px}.tournament-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;align-items:center;padding:85px 0 25px}.tournament-copy .display{font-size:clamp(65px,9vw,125px)}.tournament-copy>p:not(.eyebrow){max-width:350px;margin:30px 0;color:#aeb4a9}.button{display:inline-flex;align-items:center;justify-content:space-between;gap:35px;padding:17px 20px;font-size:10px;font-weight:700;letter-spacing:.08em;transition:.25s}.button-dark{background:#01523f;color:#10130f}.button:hover{transform:translateY(-4px)}.tournament-visual{height:570px;position:relative;background:#242b21;overflow:hidden}.tournament-photo{position:absolute;inset:0;background:url("https://static.piquet.pt/PF37981/l/jogo-padel_1683199537196_1767374991688.png") center/cover;filter:saturate(.65)}.tournament-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#10130fd9,transparent 70%)}.tournament-tag{position:absolute;top:25px;right:25px;z-index:2;border:1px solid #ffffff80;border-radius:50%;width:90px;height:90px;display:grid;place-content:center;text-align:center;font:700 15px/.95 "Barlow Condensed";transform:rotate(10deg)}.tournament-bottom{position:absolute;bottom:25px;left:25px;right:25px;z-index:2;display:flex;justify-content:space-between;align-items:end;font-size:10px;letter-spacing:.12em}.tournament-bottom strong{font:700 24px "Barlow Condensed"}.small-note{font-size:10px;color:#858c80}.community{min-height:700px;position:relative;display:flex;align-items:center;padding:100px 8%;overflow:hidden}.community-bg{background-image:url("https://payment-ag.de/assets/hero-padel-BmkvcU5a.jpg");filter:grayscale(.35) brightness(.55)}.community:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b100ce8,#0b100c50)}.community-content{position:relative;z-index:2;max-width:720px}.community-content .display{font-size:clamp(80px,12vw,165px);margin:35px 0}.community-desc{max-width:340px;font-size:13px;line-height:1.8;color:#d0d5cc;margin-bottom:28px}.button-light{background:#f1f1e9;color:#11150f}.community-side{position:absolute;z-index:2;right:5%;bottom:50px;writing-mode:vertical-rl;font-size:9px;letter-spacing:.18em;color:#ffffffa0}.gallery{background:#e9e9df;color:#11150f}.gallery .section-label{border-color:#1115;color:#666d60}.gallery-heading{display:flex;justify-content:space-between;align-items:end;padding:75px 0 55px}.gallery-heading .display{font-size:clamp(65px,9vw,125px)}.gallery-heading em{color:#01523f}.gallery-heading>p{max-width:260px;color:#53594e}.gallery-grid{display:grid;grid-template-columns:1.1fr .8fr 1fr;gap:15px;align-items:start}.gallery-item span{display:block;font-size:9px;letter-spacing:.13em;margin-top:12px;color:#60665c}.gallery-img{background-size:cover;background-position:center;filter:saturate(.72)}.gallery-a .gallery-img{height:400px}.gallery-b{margin-top:85px}.gallery-b .gallery-img{height:300px}.gallery-c{margin-top:30px}.gallery-c .gallery-img{height:350px}.g-one{background-image:url("https://payment-ag.de/assets/hero-padel-BmkvcU5a.jpg")}.g-two{background-image:url("https://images.squarespace-cdn.com/content/v1/609b9c22e5e6ae43afc408f2/4a41bd9e-0cce-4a19-87b2-f61b5ed2e9ea/INDOOR%2BPADEL%2BCOURT.png")}.g-three{background-image:url("https://r2-bucket.flowith.net/f/94d197387093688f/padel_court_led_stadium_index_5%401376x768.jpeg")}.join{padding:65px 8% 80px;background:#01523f;color:#10130f}.join-top,.join-bottom{display:flex;justify-content:space-between;font-size:9px;font-weight:700;letter-spacing:.14em}.join-title{font:900 clamp(100px,19vw,270px)/.72 "Barlow Condensed";letter-spacing:-.06em;margin:100px 0 80px}.join-title em{color:#f1f1e9;-webkit-text-stroke:1px #10130f}.join-bottom{align-items:end}.join-bottom p{font-size:13px;line-height:1.6;letter-spacing:0;font-weight:500}.join-circle{width:125px;height:125px;border:1px solid #10130f;border-radius:50%;display:grid;place-content:center;text-align:center;font:800 17px/.95 "Barlow Condensed";transition:.3s}.join-circle span{font-size:13px;margin-top:8px}.join-circle:hover{background:#10130f;color:#01523f;transform:rotate(-12deg)}footer{padding:80px 8% 25px;background:#10130f}.footer-main{display:flex;justify-content:space-between;padding-bottom:85px}.footer-brand h2{font:800 clamp(48px,7vw,90px)/.82 "Barlow Condensed";letter-spacing:-.03em;margin:35px 0 0}.footer-brand h2 em{font-style:normal;color:#01523f}.footer-links{display:flex;gap:100px;padding-top:10px}.footer-links>div{display:flex;flex-direction:column;gap:14px}.footer-label{font-size:9px;letter-spacing:.15em;color:#8b9387;margin-bottom:12px}.footer-links a{font-size:12px;color:#d7dacf}.footer-links a:hover{color:#01523f}.footer-bottom{border-top:1px solid #ffffff30;padding-top:18px;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.1em;color:#899184}.cursor-glow{position:fixed;width:240px;height:240px;border-radius:50%;background:#01523f0a;pointer-events:none;z-index:1;transform:translate(-50%,-50%);filter:blur(18px)}.reveal{will-change:transform,opacity}
+@media(max-width:800px){.site-header{height:72px;padding:0 6%}.desktop-nav,.nav-cta{display:none}.menu-toggle{display:flex;flex-direction:column;gap:6px;padding:10px}.menu-toggle span{width:25px;height:2px;background:#f2f1e9}.hero{min-height:720px;padding:120px 6% 65px}.hero-topline{left:6%;right:6%;top:95px;font-size:8px}.hero-title{font-size:clamp(100px,24vw,180px)}.hero-side-note{display:none}.hero-index{right:6%;bottom:28px}.section-pad{padding:85px 6%}.intro-grid{grid-template-columns:1fr;gap:35px;padding:65px 0 20px}.intro-stamp{right:7%;top:125px;width:55px;height:55px;font-size:9px}.display{font-size:clamp(70px,17vw,115px)}.feature-image{height:550px}.feature-word{left:6%;font-size:clamp(100px,21vw,160px)}.feature-caption{left:6%;right:6%;font-size:8px}.experience-head{display:block;padding:60px 0 35px}.experience-head>p{max-width:330px;margin-top:25px}.service-grid{grid-template-columns:1fr;gap:35px}.service-img{height:390px}.manifesto{padding:85px 6% 35px}.manifesto-text{font-size:clamp(55px,12vw,95px);margin:60px 0 70px}.tournament-layout{grid-template-columns:1fr;gap:40px;padding:60px 0 20px}.tournament-visual{height:440px}.community{min-height:650px;padding:85px 6%}.community-content .display{font-size:clamp(85px,18vw,140px)}.gallery-heading{display:block;padding:60px 0 35px}.gallery-heading>p{margin-top:25px}.gallery-grid{grid-template-columns:1fr 1fr;gap:12px}.gallery-a .gallery-img{height:300px}.gallery-b{margin-top:55px}.gallery-b .gallery-img{height:230px}.gallery-c{grid-column:1/-1;margin:15px 18% 0 0}.gallery-c .gallery-img{height:280px}.join{padding:50px 6% 60px}.join-title{font-size:clamp(110px,24vw,190px);margin:80px 0 65px}.footer-main{display:block;padding-bottom:55px}.footer-links{gap:50px;margin-top:60px;flex-wrap:wrap}.footer-bottom{gap:14px;flex-wrap:wrap;font-size:8px}.cursor-glow{display:none}}
+@media(max-width:430px){.hero-topline span:last-child{display:none}.hero{min-height:680px}.hero-title{font-size:27vw}.hero-bottom{gap:16px}.hero-bottom p{font-size:12px}.round-link{width:44px;height:44px}.service-img{height:310px}.tournament-visual{height:350px}.gallery-grid{grid-template-columns:1fr}.gallery-b,.gallery-c{margin:25px 0 0}.gallery-c{grid-column:auto}.gallery-a .gallery-img,.gallery-b .gallery-img,.gallery-c .gallery-img{height:300px}.join-circle{width:100px;height:100px}.footer-links{gap:35px}.footer-links>div{min-width:130px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* Official Kochi Padel Club identity */
+.brand-logo{width:62px;height:62px;object-fit:contain;border-radius:50%;display:block}
+.footer-logo{width:118px;height:118px;object-fit:contain;border-radius:50%;display:block}
+@media(max-width:800px){.brand-logo{width:54px;height:54px}.footer-logo{width:96px;height:96px}}
+
+/* Final brand pass: Kochi Padel Club deep green / charcoal / white */
+:root{--kpc-green:#01523f;--kpc-charcoal:#0c1014;--kpc-white:#f7f8f5}
+body{background:var(--kpc-charcoal);color:var(--kpc-white)}
+.hero{min-height:100svh;height:100svh;max-height:none}
+.hero-bg{background-position:center center;background-size:cover}
+.hero-shade{background:linear-gradient(90deg,rgba(5,14,12,.82) 0%,rgba(5,14,12,.48) 48%,rgba(5,14,12,.16) 100%),linear-gradient(0deg,var(--kpc-charcoal) 0%,transparent 27%)}
+.brand-logo{width:66px;height:66px;object-fit:contain;border-radius:50%;display:block}
+.footer-logo{width:124px;height:124px;object-fit:contain;border-radius:50%;display:block}
+.mobile-menu{display:none}
+@media(max-width:800px){
+  .brand-logo{width:54px;height:54px}
+  .mobile-menu{position:absolute;top:72px;left:0;right:0;background:#0c1014f5;padding:22px 6% 28px;display:flex;flex-direction:column;gap:20px;transform:translateY(-10px);opacity:0;visibility:hidden;transition:.25s}
+  .menu-open .mobile-menu{transform:translateY(0);opacity:1;visibility:visible}
+  .mobile-menu a{font:700 28px "Barlow Condensed";text-transform:uppercase}
+  .menu-open .menu-toggle span:first-child{transform:translateY(4px) rotate(45deg)}
+  .menu-open .menu-toggle span:last-child{transform:translateY(-4px) rotate(-45deg)}
+  .menu-toggle span{transition:.2s}
+  .footer-logo{width:96px;height:96px}
+}
+
+
+/* Contrast correction: all text on KPC green surfaces is white */
+.nav-cta,
+.ticker,
+.manifesto,
+.button-dark,
+.join {
+  color: #ffffff;
+}
+.nav-cta span,
+.ticker-track,
+.manifesto-kicker,
+.manifesto-text,
+.manifesto-bottom,
+.button-dark span,
+.join-top,
+.join-title,
+.join-bottom,
+.join-circle,
+.join-circle span {
+  color: #ffffff;
+}
+.manifesto-text .green-text,
+.join-title em {
+  color: #ffffff;
+  -webkit-text-stroke: 0;
+}
+.manifesto-bottom {
+  border-top-color: rgba(255,255,255,.55);
+}
+.join-circle {
+  border-color: rgba(255,255,255,.85);
+}
+.join-circle:hover {
+  background: #ffffff;
+  color: #01523f;
+}
+.join-circle:hover span {
+  color: #01523f;
+}
+.nav-cta:hover,
+.button-dark:hover {
+  color: #ffffff;
+}
+
+
+/* Seamless, gap-free infinite marquee */
+.ticker{overflow:hidden;position:relative}
+.ticker-track{
+  display:flex;
+  width:max-content;
+  min-width:0;
+  justify-content:flex-start;
+  gap:0;
+  animation:ticker-loop 30s linear infinite;
+  will-change:transform;
+}
+.ticker-group{
+  display:flex;
+  align-items:center;
+  flex:0 0 auto;
+  gap:clamp(28px,4vw,64px);
+  padding-right:clamp(28px,4vw,64px);
+  white-space:nowrap;
+}
+.ticker-group span{display:inline-block;white-space:nowrap}
+.ticker-group b{flex:0 0 auto}
+@keyframes ticker-loop{
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(-25%,0,0)}
+}
+@media(prefers-reduced-motion:reduce){
+  .ticker-track{animation:none;transform:none}
+}
+
+/* Custom cursor with a smooth trailing ring (desktop / fine pointer only) */
+.custom-cursor-ring,.custom-cursor-dot{
+  position:fixed;
+  top:0;left:0;
+  pointer-events:none;
+  z-index:9999;
+  opacity:0;
+  transition:opacity .2s ease, width .25s ease, height .25s ease, border-color .25s ease, background .25s ease;
+}
+.custom-cursor-ring{
+  width:38px;height:38px;
+  border:1px solid rgba(255,255,255,.85);
+  border-radius:50%;
+  margin:-19px 0 0 -19px;
+  opacity:0;
+}
+.custom-cursor-dot{
+  width:6px;height:6px;
+  border-radius:50%;
+  background:#ffffff;
+  opacity:0;
+}
+body.has-custom-cursor,body.has-custom-cursor a,body.has-custom-cursor button{cursor:none}
+body.has-custom-cursor .custom-cursor-ring,
+body.has-custom-cursor .custom-cursor-dot{opacity:1}
+body.cursor-hover .custom-cursor-ring{
+  width:56px;height:56px;
+  margin:-28px 0 0 -28px;
+  border-color:#01523f;
+  background:rgba(1,82,63,.13);
+}
+body.cursor-hover .custom-cursor-dot{
+  width:9px;height:9px;
+  background:#ffffff;
+}
+@media(max-width:800px),(pointer:coarse){
+  .custom-cursor-ring,.custom-cursor-dot{display:none!important}
+  body.has-custom-cursor,body.has-custom-cursor a,body.has-custom-cursor button{cursor:auto}
+}
+
+/* Continuous ticker: four equal sequences, translate exactly one sequence per loop */
+.ticker-track{width:max-content;flex-wrap:nowrap}
+.ticker-group{flex:0 0 auto}
+
+
+/* Image repairs: unique Padel photos for every missing service/gallery slot */
+.img-coach{background-image:url("https://images.pexels.com/photos/35248472/pexels-photo-35248472.jpeg?cs=srgb&dl=pexels-anhelina-vasylyk-734724285-35248472.jpg&fm=jpg")!important;background-size:cover;background-position:center 38%;background-color:#18251f}
+.img-community{background-image:url("https://images.pexels.com/photos/35248383/pexels-photo-35248383.jpeg?cs=srgb&dl=pexels-anhelina-vasylyk-734724285-35248383.jpg&fm=jpg")!important;background-size:cover;background-position:center 35%;background-color:#18251f}
+.g-one{background-image:url("https://images.pexels.com/photos/37978999/pexels-photo-37978999.jpeg?cs=srgb&dl=pexels-ivanhdz-37978999.jpg&fm=jpg")!important;background-size:cover;background-position:center 42%;background-color:#18251f}
+.g-two{background-image:url("https://images.pexels.com/photos/35248327/pexels-photo-35248327.jpeg?cs=srgb&dl=pexels-anhelina-vasylyk-734724285-35248327.jpg&fm=jpg")!important;background-size:cover;background-position:center 45%;background-color:#18251f}
+.g-three{background-image:url("https://images.pexels.com/photos/35248261/pexels-photo-35248261.jpeg?cs=srgb&dl=pexels-anhelina-vasylyk-734724285-35248261.jpg&fm=jpg")!important;background-size:cover;background-position:center 38%;background-color:#18251f}
+.gallery-img,.service-img{background-repeat:no-repeat}
+
+/* Packaged local Padel photography — works when index.html is opened from disk */
+.img-court{
+  background-image:url("assets/padel-service-play.jpg")!important;
+  background-size:cover;background-position:center 42%;background-repeat:no-repeat;
+}
+.img-coach{
+  background-image:url("assets/padel-service-coaching.jpg")!important;
+  background-size:cover;background-position:center 38%;background-repeat:no-repeat;
+}
+.img-community{
+  background-image:url("assets/padel-service-community.jpg")!important;
+  background-size:cover;background-position:center 40%;background-repeat:no-repeat;
+}
+.g-one{
+  background-image:url("assets/padel-gallery-court.jpg")!important;
+  background-size:cover;background-position:center 45%;background-repeat:no-repeat;
+}
+.g-two{
+  background-image:url("assets/padel-gallery-racket.jpg")!important;
+  background-size:cover;background-position:center 50%;background-repeat:no-repeat;
+}
+.g-three{
+  background-image:url("assets/padel-gallery-court-alt.jpg")!important;
+  background-size:cover;background-position:center 42%;background-repeat:no-repeat;
+}
+
+
+/* Typography spacing refinement: prevent display lines and labels from feeling cramped */
+.hero-title{
+  line-height:.86;
+  letter-spacing:-.045em;
+  margin:42px 0 50px;
+}
+.hero-title .line + .line{margin-top:10px}
+.display{
+  line-height:.92;
+  letter-spacing:-.028em;
+}
+.feature-word{
+  line-height:.82;
+  letter-spacing:-.032em;
+}
+.manifesto-text{
+  line-height:.98;
+  letter-spacing:-.03em;
+}
+.join-title{
+  line-height:.82;
+  letter-spacing:-.05em;
+}
+.hero-topline{
+  top:126px;
+  align-items:center;
+  gap:24px;
+}
+.hero-content{
+  margin-top:58px;
+}
+.section-label{
+  line-height:1.6;
+  padding-top:18px;
+}
+.service-info h3{
+  line-height:1.12;
+  margin-bottom:10px;
+}
+.footer-brand h2{
+  line-height:.9;
+}
+@media(max-width:800px){
+  .hero-title{line-height:.88;margin:34px 0 42px}
+  .hero-title .line + .line{margin-top:7px}
+  .display{line-height:.94}
+  .feature-word{line-height:.84}
+  .manifesto-text{line-height:1}
+  .join-title{line-height:.84}
+  .hero-topline{top:105px;gap:12px}
+  .hero-content{margin-top:42px}
+}
+@media(max-width:430px){
+  .hero-topline{top:98px}
+  .hero-title{line-height:.9}
+}
+
+/* Three-card experience layout: render real local images for reliable visibility */
+.service-grid{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:20px!important;
+  width:100%;
+  align-items:start;
+}
+.service-card{
+  display:block!important;
+  width:100%;
+  min-width:0;
+  opacity:1;
+  visibility:visible;
+}
+.service-img{
+  display:block!important;
+  width:100%!important;
+  height:clamp(250px,27vw,390px)!important;
+  object-fit:cover!important;
+  background:none!important;
+  filter:saturate(.82);
+}
+@media(max-width:800px){
+  .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important}
+  .service-img{height:300px!important}
+}
+@media(max-width:540px){
+  .service-grid{grid-template-columns:1fr!important;gap:28px!important}
+  .service-img{height:340px!important}
+}
+
+
+/* FINAL FIX: keep all three experience cards in one row at every viewport width.
+   Previous tablet/mobile media rules were overriding the desktop three-column grid. */
+#experience .service-grid{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  width:100%!important;
+  max-width:none!important;
+  gap:clamp(10px,1.5vw,22px)!important;
+  align-items:start!important;
+}
+#experience .service-card{
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:none!important;
+  opacity:1!important;
+  visibility:visible!important;
+  transform:none;
+}
+#experience .service-img{
+  display:block!important;
+  width:100%!important;
+  height:clamp(150px,26vw,390px)!important;
+  object-fit:cover!important;
+}
+@media(max-width:800px){
+  #experience .service-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  }
+  #experience .service-img{
+    height:clamp(125px,28vw,260px)!important;
+  }
+  #experience .service-info h3{
+    font-size:clamp(15px,3vw,28px)!important;
+  }
+  #experience .service-info p{
+    font-size:clamp(9px,1.5vw,11px)!important;
+  }
+}
+@media(max-width:540px){
+  #experience .service-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:8px!important;
+  }
+  #experience .service-img{
+    height:clamp(105px,32vw,180px)!important;
+  }
+  #experience .service-info{
+    padding:10px 0!important;
+  }
+  #experience .service-info>span{display:none}
+}
+
+
+/* Align the three experience cards precisely along one shared top edge */
+#experience .service-grid{
+  align-items:start!important;
+}
+#experience .service-card,
+#experience .service-one,
+#experience .service-two,
+#experience .service-three{
+  align-self:start!important;
+  position:relative!important;
+  top:0!important;
+  margin-top:0!important;
+  transform:none!important;
+}
+#experience .service-img{
+  height:clamp(220px,26vw,390px)!important;
+  aspect-ratio:1 / 1;
+  object-fit:cover!important;
+  vertical-align:top;
+}
+
+
+/* Gallery: three equal-size images, aligned in one clean row */
+#gallery .gallery-grid{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:clamp(12px,1.5vw,22px)!important;
+  align-items:start!important;
+}
+#gallery .gallery-item,
+#gallery .gallery-a,
+#gallery .gallery-b,
+#gallery .gallery-c{
+  width:100%!important;
+  min-width:0!important;
+  margin:0!important;
+  align-self:start!important;
+  transform:none!important;
+}
+#gallery .gallery-img,
+#gallery .gallery-a .gallery-img,
+#gallery .gallery-b .gallery-img,
+#gallery .gallery-c .gallery-img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  aspect-ratio:4 / 3!important;
+  min-height:0!important;
+  object-fit:cover!important;
+  background-size:cover!important;
+  background-position:center!important;
+}
+#gallery .gallery-item span{
+  margin-top:12px!important;
+}
+@media(max-width:800px){
+  #gallery .gallery-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:10px!important;
+  }
+  #gallery .gallery-img,
+  #gallery .gallery-a .gallery-img,
+  #gallery .gallery-b .gallery-img,
+  #gallery .gallery-c .gallery-img{
+    aspect-ratio:1 / 1!important;
+  }
+  #gallery .gallery-item span{
+    font-size:8px!important;
+    letter-spacing:.06em!important;
+  }
+}
+@media(max-width:540px){
+  #gallery .gallery-grid{
+    grid-template-columns:1fr!important;
+    gap:22px!important;
+  }
+  #gallery .gallery-img,
+  #gallery .gallery-a .gallery-img,
+  #gallery .gallery-b .gallery-img,
+  #gallery .gallery-c .gallery-img{
+    aspect-ratio:4 / 3!important;
+  }
+}
+
+
+/* Correct gallery selectors (the section uses class="gallery", not id="gallery").
+   Force three equal columns and identical image boxes. */
+.gallery .gallery-grid{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:clamp(12px,1.5vw,22px)!important;
+  align-items:start!important;
+  width:100%!important;
+}
+.gallery .gallery-item,
+.gallery .gallery-a,
+.gallery .gallery-b,
+.gallery .gallery-c{
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+  align-self:start!important;
+  transform:none!important;
+  position:relative!important;
+  top:0!important;
+}
+.gallery .gallery-img,
+.gallery .gallery-item .gallery-img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  aspect-ratio:4 / 3!important;
+  min-height:0!important;
+  max-height:none!important;
+  object-fit:cover!important;
+  background-size:cover!important;
+  background-position:center!important;
+  background-repeat:no-repeat!important;
+  overflow:hidden!important;
+}
+.gallery .gallery-item span{
+  display:block!important;
+  margin-top:12px!important;
+}
+@media(max-width:800px){
+  .gallery .gallery-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    gap:10px!important;
+  }
+  .gallery .gallery-item span{
+    font-size:8px!important;
+    letter-spacing:.05em!important;
+  }
+}
+@media(max-width:540px){
+  .gallery .gallery-grid{
+    grid-template-columns:1fr!important;
+    gap:20px!important;
+  }
+  .gallery .gallery-img,
+  .gallery .gallery-item .gallery-img{
+    aspect-ratio:4 / 3!important;
+  }
+}
+
+
+/* Hero bottom copy + scroll cue: lift above the ticker and align together */
+.hero-bottom{
+  position:relative;
+  margin-top:-42px!important;
+  align-items:center!important;
+  gap:28px!important;
+  z-index:4;
+}
+.hero-bottom p{
+  line-height:1.6!important;
+}
+.hero-bottom .round-link{
+  flex:0 0 52px;
+  transform:translateY(-2px);
+}
+@media(max-width:800px){
+  .hero-bottom{
+    margin-top:-28px!important;
+    gap:18px!important;
+  }
+  .hero-bottom .round-link{
+    flex-basis:44px;
+  }
+}
